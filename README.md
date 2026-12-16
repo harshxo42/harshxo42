@@ -8,6 +8,14 @@
 
 <h2 align="center">⚡ Welcome to My Cyber Space ⚡</h2>
 
+<h3 align="center">🌐 Explore My Portfolio</h3>
+
+<p align="center">
+  <a href="https://harsh-portfolio-one-khaki.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+  </a>
+</p>
+
 <p align="center"><b>AI/ML • Generative AI • Backend • Problem Solving</b></p>
 
 <p align="center">
