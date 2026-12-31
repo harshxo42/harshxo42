@@ -40,10 +40,15 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at G.L. Bajaj Institute of Tec
     <td width="50%" valign="top">
       <h3 align="center">Nexus AI</h3>
       <p align="center"><b>Agentic Browser Copilot</b></p>
+      <p align="center">
+        <a href="https://harshxo42.github.io/Nexus-AI/"><img src="https://raw.githubusercontent.com/harshxo42/harshxo42/main/assets/nexus-ai-preview.png" width="100%" alt="Nexus AI product website" /></a>
+        <br><sub>Official product website and installation page</sub>
+      </p>
       <p>A Chrome extension and FastAPI backend that understands web pages, searches saved knowledge and runs browser actions, pausing for human approval before consequential ones.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Gemini</code> <code>pgvector</code> <code>Redis</code> <code>React</code> <code>TypeScript</code></p>
       <p align="center">
         <a href="https://github.com/harshxo42/Nexus-AI"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nexus AI repository" /></a>
+        <a href="https://harshxo42.github.io/Nexus-AI/"><img src="https://img.shields.io/badge/Live-Website-00C853?style=for-the-badge&logo=githubpages&logoColor=white" alt="Nexus AI live website" /></a>
       </p>
       <details>
         <summary><b>Technical details</b></summary>
@@ -61,6 +66,10 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at G.L. Bajaj Institute of Tec
     <td width="50%" valign="top">
       <h3 align="center">Aegis AI</h3>
       <p align="center"><b>Emergency Healthcare Response Platform</b></p>
+      <p align="center">
+        <a href="https://aegis-ai-ruddy.vercel.app/"><img src="https://raw.githubusercontent.com/harshxo42/harshxo42/main/assets/aegis-ai-preview.png" width="100%" alt="Aegis AI sign-in screen" /></a>
+        <br><sub>Live application, sign-in screen</sub>
+      </p>
       <p>A full-stack platform combining an AI health assistant, medical report analysis, SOS workflows and hospital discovery behind role-based access control.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>OpenRouter</code> <code>PostgreSQL</code> <code>Redis</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
       <p align="center">
@@ -85,7 +94,7 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at G.L. Bajaj Institute of Tec
 
 ## 🧪 Technical Assessments & Engineering Challenges
 
-<sub>Built for technical hiring assessments. These are not flagship personal projects or professional work experience.</sub>
+Selected engineering challenges completed as part of technical hiring assessments, demonstrating hands-on experience in Agentic AI, DevSecOps, system reliability, and secure software engineering.
 
 <table>
   <tr>
@@ -110,7 +119,7 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at G.L. Bajaj Institute of Tec
     <td width="50%" valign="top">
       <h4>Twiggy Genie</h4>
       <sub><b>Agentic AI Engineering Assessment · India AI Open</b><br>A simulated food-ordering agent over an authenticated MCP server.</sub>
-      <p><sub><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>LLM Tool Calling</code> <code>SQLite</code> <code>SSE</code></sub></p>
+      <p><sub><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>LLM Tool Calling</code> <code>Pydantic</code> <code>SQLite</code> <code>SSE</code></sub></p>
       <a href="https://github.com/harshxo42/twiggy-genie"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white" alt="Twiggy Genie repository" /></a>
       <details>
         <summary><sub><b>Technical details</b></sub></summary>
@@ -195,10 +204,7 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at G.L. Bajaj Institute of Tec
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshxo42/harshxo42/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/harshxo42/harshxo42/output/github-snake.svg" alt="Snake animation of my GitHub contributions" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/harshxo42/harshxo42/output/github-snake.svg" alt="Snake animation of my GitHub contributions" width="100%" />
 </p>
 
 ## 📫 Let's Connect
